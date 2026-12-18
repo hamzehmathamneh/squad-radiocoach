@@ -47,7 +47,9 @@ pip install -r requirements.txt pyinstaller
 python build.py                                     build release/SquadRadioCoach.zip
 ```
 
-## Credits
+## Licence and credits
+
+The source code is under the [MIT licence](LICENSE).
 
 Speech model: [Parakeet TDT 0.6B v2](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2) by NVIDIA, [converted to ONNX](https://huggingface.co/istupakov/parakeet-tdt-0.6b-v2-onnx) by istupakov, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The licences of all other parts are in `licenses.txt` in the download.
 
