@@ -1,0 +1,9 @@
+__pycache__/
+release/
+data/
+# your own settings, made by the app
+config.json
+*.log
+.env
+# not part of the app
+radio-coach-reddit.png

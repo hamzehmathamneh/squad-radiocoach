@@ -1,0 +1,5 @@
+onnx-asr[cpu]>=0.7,<1
+sounddevice>=0.5,<1
+soundcard>=0.4.5,<0.5
+numpy>=2,<3
+pillow>=11,<13
